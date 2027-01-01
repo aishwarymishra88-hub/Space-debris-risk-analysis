@@ -96,3 +96,11 @@ Dashboard Analytics
 
 ## Conclusion
 The project demonstrates a simplified analytical system for identifying potential collision risks between satellites and space debris. It combines data processing, visualization, and dashboard-based reporting to provide meaningful orbital insights.
+
+
+## Run Locally
+git clone https://github.com/aishwarymishra88-hub/Space-debris-risk-analysis.git
+
+```
+
+
